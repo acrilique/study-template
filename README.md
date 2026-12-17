@@ -7,8 +7,8 @@ This folder layout turns a coding agent (OpenCode, Claude Code) into a strict So
 1. Copy the template and make it a git repo:
 
    ```sh
-   cp -r ~/dev/markdown/study-template ~/path/to/my-subject
-   cd ~/path/to/my-subject
+   git clone https://github.com/acrilique/study-template my-subject
+   cd my-subject
    rm -rf .git   # drop the template's history
    git init
    ```
