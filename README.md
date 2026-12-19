@@ -47,7 +47,7 @@ Commands that work at any point:
 | Say | Effect |
 |---|---|
 | `show progress` | Renders the skill map with level bars |
-| `harder` / `easier` | Adjusts difficulty; `harder` unlocks Level 5 edge cases |
+| `harder` / `easier` | Adjusts difficulty |
 | `just tell me` | Gives the answer for the current question only |
 | `wrap up` / `end session` / `save state` | Writes progress to disk |
 

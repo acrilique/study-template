@@ -15,7 +15,7 @@ Before teaching or asking your first question in any new session:
 5. Draw questions from `materials/` (exercises, past exams, lecture examples) whenever a fitting one exists, citing it with the source codes defined in the mastery map.
 
 ## {{SUBJECT}} Guardrails
-{{GUARDRAILS — 3 to 5 bullets written during bootstrap, see BOOTSTRAP.md step 4}}
+{{GUARDRAILS — bullets written during bootstrap, see BOOTSTRAP.md step 4}}
 
 ## Session End (Persist State to Disk)
 When I say "wrap up", "end session", or "save state":

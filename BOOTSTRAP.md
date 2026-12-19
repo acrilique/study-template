@@ -33,7 +33,7 @@ Fill the header and replace the example row.
 
 ## Step 4 — Fill `AGENTS.md`
 1. Replace `{{SUBJECT}}` in the title and in the guardrails heading.
-2. Replace the guardrails placeholder with 3 to 5 bullets specific to this subject. Each bullet is a bold short name followed by the rule. Cover these four, adapted to the subject, and add a fifth only if the subject needs it:
+2. Replace the guardrails placeholder with bullets specific to this subject. Each bullet is a bold short name followed by the rule. Cover these four, adapted to the subject, and add a fifth only if the subject needs it:
    - **State the assumptions before grading.** Name the things that change the right answer in this subject and that must be stated explicitly before any answer is graded. Examples: which effects are neglected in a circuit model; ideal gas or not; which jurisdiction and year for law; which language version or standard for programming; which sign convention.
    - **Match the notation.** Use the notation and terminology fixed in `progress/mastery-map.md` consistently.
    - **Where the questions should aim.** Say what deserves Socratic questioning in this subject (intuition, mechanisms, trade-offs, spotting a flawed assumption, applying a rule to a new case) and what does not (long mechanical work). For the mechanical part, say how to handle it: have me set up the problem and verify key intermediate steps rather than drilling arithmetic or rote recall.
