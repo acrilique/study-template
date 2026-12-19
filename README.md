@@ -46,7 +46,7 @@ Commands that work at any point:
 
 | Say | Effect |
 |---|---|
-| `show progress` | Renders the skill map with level bars |
+| `show progress` | Renders the mastery map with a level bar per row |
 | `harder` / `easier` | Adjusts difficulty |
 | `just tell me` | Gives the answer for the current question only |
 | `wrap up` / `end session` / `save state` | Writes progress to disk |
@@ -60,4 +60,4 @@ Commands that work at any point:
 | `progress/mastery-map.md` | One row per topic, with concrete subskills, prerequisites, a 0–5 level, last review date, and notes. This is the memory. |
 | `progress/misconceptions.md` | Specific mistakes you made, kept until you pass two independent checks on each. |
 | `materials/` | Your slides, problem sets, past exams, lab guides. Any folder structure. |
-| `.opencode/skills/socratic-tutor/` | The tutoring method: one question at a time, no answers handed over, levels earned on two or more checks. Stolen from https://github.com/janestreet/agent_skills |
+| `.opencode/skills/socratic-tutor/` | The tutoring method: one question at a time, no answers handed over, levels earned on two or more checks. Adapted from [janestreet/agent_skills](https://github.com/janestreet/agent_skills) under the MIT licence, which is kept next to it in `LICENSE.md`. |

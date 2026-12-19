@@ -43,6 +43,10 @@ Fill the header and replace the example row.
 
 ## Step 5 — Finish
 1. Leave `progress/misconceptions.md` as it is. It fills up during sessions.
-2. Delete `BOOTSTRAP.md`, and replace the template's `README.md` with a three-line one: subject, goal and deadline, and "open the agent here and say *teach me*".
-3. Check that no `{{` remains anywhere: `grep -rn '{{' --include='*.md' .`
-4. Show me the list of rows (number, topic, prerequisites), the guardrails you wrote, and any files you could not read. Ask me to correct the map before the first session. Do not start tutoring in this session unless I ask.
+2. Delete `BOOTSTRAP.md`.
+3. Trim the template's `README.md` into the workspace's own:
+   - Replace everything above `## A study session` with the subject as the title and one line stating the goal and deadline.
+   - Keep the `## A study session` section, including the command table, unchanged.
+   - In `## What is in here`, delete the `BOOTSTRAP.md` row and the sentence "Has placeholders that bootstrap fills in."
+4. Check that no `{{` remains anywhere: `grep -rn '{{' --include='*.md' .`
+5. Show me the list of rows (number, topic, prerequisites), the guardrails you wrote, and any files you could not read. Ask me to correct the map before the first session. Do not start tutoring in this session unless I ask.
